@@ -58,8 +58,8 @@ export function getKeyframes(selectedFloor: number, mobile: boolean, room: strin
     // 0 hero
     {
       // low, street-level "hero shot" looking up at the building; the rig adds a slow orbit
-      pos: mobile ? [58, 6, 100] : [36, 3.2, 50],
-      tgt: [mobile ? 3 : -2, mobile ? -2 : 12.5, 0],
+      pos: mobile ? [40, 16, 74] : [36, 3.2, 50],
+      tgt: [mobile ? 2 : -2, mobile ? 2 : 12.5, 0],
       yaw: 0,
       sway: 0,
       explode: 0,
